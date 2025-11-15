@@ -1,0 +1,5 @@
+com\mycompany\test\controller\itemController.class
+com\mycompany\test\servies\ItemServies.class
+com\mycompany\test\servies\ItemService.class
+com\mycompany\test\model\Item.class
+com\mycompany\test\Test.class
